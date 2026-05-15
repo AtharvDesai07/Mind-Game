@@ -1,0 +1,52 @@
+body{
+    align-items: center;
+}
+h3{
+    text-align: center;
+}
+h2{
+    text-align: center;
+}
+.one{
+   
+    height: 100px;
+    width: 100px;
+    border: 5px solid black;
+    border-radius: 50%;
+    margin: 15px;
+    
+    
+}
+.container{
+     display: flex;
+    justify-content: center;
+    
+}
+.red{
+    background-color: #f99b45;
+}
+.yellow{
+    background-color: #d95980;
+}
+.green{
+    background-color: #819ff9;
+}
+.blue{
+    background-color: #f2ff09;
+}
+.orange
+{
+    background-color: red;
+}
+.pink{
+    background-color: rgb(15, 154, 15);
+}
+.flash{
+    background-color: black;
+}
+b{
+    color: red;
+}
+#color{
+    color: rgb(4, 71, 4)
+}
